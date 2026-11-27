@@ -1,0 +1,13 @@
+{
+    "type": "my-robot",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "my-robot",
+            "sdkconfig_append": [
+                "CONFIG_LCD_ST7789_240X240=y",
+                "CONFIG_USE_DEVICE_AEC=y"
+            ]
+        }
+    ]
+}
